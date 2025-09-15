@@ -1,0 +1,52 @@
+#intro{
+    height:calc(100vh - 4rem);
+    width:100vw;
+    max-width: 75rem;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+}
+.introImg{
+    position: absolute;
+    top: -4rem;
+    right: 0;
+    z-index: -1;
+    object-fit: cover;
+    height: 100vh;
+}
+
+.introContant{ 
+   height: 100vh;
+   width: 100vw;
+   padding: 2rem;
+   font-size: 3rem;
+   font-weight: 700;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   font-family: poppins;
+}
+
+.hello{
+    font-size: 1.75rem;
+    font-weight: 100;
+}
+
+.introname{
+    color: yellow;
+}
+
+.intropara{
+    font-size: medium;
+    font-weight: 300;
+    padding: 1rem 0;
+}
+
+
+@media screen and (max-width: 480px){
+   .introImg{
+    right:-20vw;
+   }
+   
+    
+}

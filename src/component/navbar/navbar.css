@@ -1,0 +1,99 @@
+.navbar{
+    background-color: #0a192f;
+    height: 5rem;
+    width: 100vw;
+    max-width: 90rem;
+     margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 3;
+   
+}
+.logo{
+    height: 4rem;
+    width: 4rem;
+    border-radius: 50%;
+    object-fit: cover;
+}   
+.nav-item{
+    margin: 1rem;
+    cursor: pointer;
+}
+
+.nav-item:hover{
+    color: yellow;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid yellow;
+}
+
+.btn{
+    background-color: white;
+    color: 000;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: 500;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease;
+}
+
+.btnImg{
+    height: 1.5rem;
+    width: 1.5rem;
+    margin: 0.5rem;
+    object-fit: cover;
+}
+
+.active{
+    color: yellow;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid yellow;
+}
+
+
+.mob-items{
+    display:none;
+    object-fit:cover;
+    height:1.8rem;
+}
+.mob-items{
+    position: absolute;
+    top: 4rem;
+    right: 2rem;
+    z-index: 2;
+    
+    flex-direction: column;
+    padding: 0.5rem;
+    height: fit-content;
+    width: 50rem;
+    max-width: 15rem;
+    background: rgb(40 40 40);
+    border-radius: 1rem;
+}
+.mob-item{
+    margin: 0.25rem;
+    padding: 0.5rem 3rem;
+    color: white;
+    background: rgb(30 30 30);
+    cursor: pointer;
+}
+
+@media (max-width: 768px){
+    .nav-items{
+        display: none;
+    }
+    .mob-items{
+        display: flex;
+    }
+    .btn{
+        display: none;
+    }
+}

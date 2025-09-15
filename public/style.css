@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    background: transparent;
+
+}
+body{
+    background: #0a192f;
+    color: #ccd6f6;
+    scroll-behavior: smooth;
+    overflow: hidden;
+    overflow-y: scroll;
+}
